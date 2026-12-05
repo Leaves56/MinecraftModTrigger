@@ -12,7 +12,42 @@ dist
 dist-ssr
 *.local
 
-# Editor directories and files
+# Rust
+target/
+Cargo.lock
+
+# Tauri
+src-tauri/target/
+src-tauri/*.exe
+src-tauri/*.msi
+src-tauri/*.dmg
+src-tauri/*.app
+src-tauri/*.deb
+src-tauri/*.rpm
+src-tauri/*.AppImage
+src-tauri/*.snap
+src-tauri/bundle/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+*.apk
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.obj
+*.o
+
+# IDE
 .vscode/*
 !.vscode/extensions.json
 .idea
@@ -22,3 +57,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Gradle
+.gradle/
+build/
+out/
+
+# Release files
+release/
+streamer-native/target/

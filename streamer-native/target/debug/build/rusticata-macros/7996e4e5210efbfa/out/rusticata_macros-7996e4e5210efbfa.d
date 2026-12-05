@@ -1,9 +1,0 @@
-C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\debug\build\rusticata-macros/7996e4e5210efbfa\out\rusticata_macros-7996e4e5210efbfa.d: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\combinator.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\debug.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\macros.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\traits.rs
-
-C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\debug\build\rusticata-macros/7996e4e5210efbfa\out\librusticata_macros-7996e4e5210efbfa.rmeta: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\combinator.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\debug.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\macros.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\traits.rs
-
-C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\lib.rs:
-C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\combinator.rs:
-C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\debug.rs:
-C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\macros.rs:
-C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rusticata-macros-4.1.0\src\traits.rs:

@@ -1,9 +1,0 @@
-C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\release\build\asn1-rs-derive/1c11f1fa440de0c2\out\asn1_rs_derive-1c11f1fa440de0c2.d: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\alias.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\container.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\sequence.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\set.rs
-
-C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\release\build\asn1-rs-derive/1c11f1fa440de0c2\out\asn1_rs_derive-1c11f1fa440de0c2.dll: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\alias.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\container.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\sequence.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\set.rs
-
-C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\lib.rs:
-C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\alias.rs:
-C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\container.rs:
-C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\sequence.rs:
-C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\asn1-rs-derive-0.4.0\src\set.rs:
