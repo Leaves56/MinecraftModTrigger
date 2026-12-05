@@ -1,0 +1,11 @@
+C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\debug\build\av1-grain/b02080bc5f56123a\out\av1_grain-b02080bc5f56123a.d: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\create.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\diff.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\diff\solver.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\diff\solver\util.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\parse.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\util.rs
+
+C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\debug\build\av1-grain/b02080bc5f56123a\out\libav1_grain-b02080bc5f56123a.rmeta: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\create.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\diff.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\diff\solver.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\diff\solver\util.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\parse.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\util.rs
+
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\lib.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\create.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\diff.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\diff\solver.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\diff\solver\util.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\parse.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\av1-grain-0.2.5\src\util.rs:

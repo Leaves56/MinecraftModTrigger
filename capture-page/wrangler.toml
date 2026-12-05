@@ -1,0 +1,7 @@
+name = "mmt-capture-page"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "dist"
+
+[env.production]
+# Custom domain can be added here
+# routes = [{ pattern = "capture.yourdomain.com/*", zone_name = "yourdomain.com" }]

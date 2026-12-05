@@ -1,0 +1,11 @@
+C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\debug\build\rcgen/28972ebe57560fc6\out\rcgen-28972ebe57560fc6.d: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\crl.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\csr.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\error.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\key_pair.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\oid.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\sign_algo.rs
+
+C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\debug\build\rcgen/28972ebe57560fc6\out\librcgen-28972ebe57560fc6.rmeta: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\crl.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\csr.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\error.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\key_pair.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\oid.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\sign_algo.rs
+
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\lib.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\crl.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\csr.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\error.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\key_pair.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\oid.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rcgen-0.11.3\src\sign_algo.rs:

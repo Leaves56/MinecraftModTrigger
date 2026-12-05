@@ -1,0 +1,10 @@
+C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\debug\build\cipher/9e64f3a6c31b7e46\out\cipher-9e64f3a6c31b7e46.d: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\block.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\errors.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_core.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_wrapper.rs
+
+C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\debug\build\cipher/9e64f3a6c31b7e46\out\libcipher-9e64f3a6c31b7e46.rmeta: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\block.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\errors.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_core.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_wrapper.rs
+
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\lib.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\block.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\errors.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_core.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cipher-0.4.4\src\stream_wrapper.rs:

@@ -1,0 +1,17 @@
+name = "mmt-signaling"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[[durable_objects.bindings]]
+name = "SIGNALING"
+class_name = "SignalingSession"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["SignalingSession"]
+
+[env]
+# Set these via `wrangler secret put` after deploy
+# TURN_USERNAME = "mmt_user"
+# TURN_PASSWORD = "your_secure_password"
+# TURN_HOST = "your-turn-server.com:3478"

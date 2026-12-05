@@ -1,0 +1,11 @@
+C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\debug\build\const-oid/273f7c48b470fc08\out\const_oid-273f7c48b470fc08.d: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\checked.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\arcs.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\encoder.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\error.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\parser.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\../README.md
+
+C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\debug\build\const-oid/273f7c48b470fc08\out\libconst_oid-273f7c48b470fc08.rmeta: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\checked.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\arcs.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\encoder.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\error.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\parser.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\../README.md
+
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\lib.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\checked.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\arcs.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\encoder.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\error.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\parser.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\const-oid-0.9.6\src\../README.md:

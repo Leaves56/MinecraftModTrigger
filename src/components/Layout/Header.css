@@ -1,0 +1,92 @@
+.header {
+  height: 64px;
+  background: rgba(24, 24, 37, 0.8);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid #313244;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.menu-button {
+  display: none;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: #313244;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #cdd6f4;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.menu-button:hover {
+  background: #45475a;
+  color: #e84c3d;
+}
+
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #cdd6f4;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.status-indicators {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #a6adc8;
+  white-space: nowrap;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  box-shadow: 0 0 8px currentColor;
+}
+
+@media (max-width: 768px) {
+  .menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .page-title {
+    font-size: 18px;
+  }
+
+  .status-indicators {
+    gap: 12px;
+  }
+
+  .status-label {
+    display: none;
+  }
+}

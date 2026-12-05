@@ -1,0 +1,9 @@
+C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\debug\build\anstyle-parse/2e6e8a60e09ab394\out\anstyle_parse-2e6e8a60e09ab394.d: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\params.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\mod.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\definitions.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\table.rs
+
+C:\Claude\Programs\Minecraft Mod Trigger\streamer-native\target\debug\build\anstyle-parse/2e6e8a60e09ab394\out\libanstyle_parse-2e6e8a60e09ab394.rmeta: C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\lib.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\params.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\mod.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\definitions.rs C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\table.rs
+
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\lib.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\params.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\mod.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\definitions.rs:
+C:\Users\elias\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\table.rs:

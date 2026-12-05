@@ -1,0 +1,82 @@
+.textarea-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.textarea-wrapper--full {
+  width: 100%;
+}
+
+.textarea-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #cdd6f4;
+}
+
+.textarea-required {
+  color: #e84c3d;
+  margin-left: 2px;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #cdd6f4;
+  background: #181825;
+  border: 1px solid #313244;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+  outline: none;
+  resize: vertical;
+}
+
+.textarea::placeholder {
+  color: #6c7086;
+}
+
+.textarea:hover:not(:disabled):not(.textarea--error) {
+  border-color: #45475a;
+}
+
+.textarea:focus {
+  border-color: #e84c3d;
+  box-shadow: 0 0 0 3px rgba(232, 76, 61, 0.2);
+}
+
+.textarea:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.textarea--error {
+  border-color: #ef4444;
+}
+
+.textarea--error:focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+}
+
+.textarea-error {
+  margin: 0;
+  font-size: 12px;
+  color: #ef4444;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.textarea-error::before {
+  content: '⚠';
+  font-size: 10px;
+}
+
+.textarea-helper {
+  margin: 0;
+  font-size: 12px;
+  color: #6c7086;
+}

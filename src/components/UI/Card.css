@@ -1,0 +1,70 @@
+.card {
+  background: #1e1e2e;
+  border: 1px solid #313244;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card--hoverable:hover {
+  border-color: #45475a;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
+
+.card--clickable {
+  cursor: pointer;
+}
+
+.card--clickable:focus-visible {
+  outline: none;
+  border-color: #e84c3d;
+  box-shadow: 0 0 0 3px rgba(232, 76, 61, 0.3);
+}
+
+/* Padding variants */
+.card--padding-none {
+  padding: 0;
+}
+
+.card--padding-sm {
+  padding: 16px;
+}
+
+.card--padding-md {
+  padding: 24px;
+}
+
+.card--padding-lg {
+  padding: 32px;
+}
+
+/* Card sections */
+.card-header {
+  padding: 24px 24px 16px;
+  border-bottom: 1px solid #313244;
+  margin: -24px -24px 16px;
+}
+
+.card-body {
+  padding: 0;
+}
+
+.card-footer {
+  padding: 16px 24px 24px;
+  border-top: 1px solid #313244;
+  margin: 16px -24px -24px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* When card has no padding, sections handle their own */
+.card--padding-none .card-header {
+  margin: 0 0 16px;
+}
+
+.card--padding-none .card-footer {
+  margin: 16px 0 0;
+}

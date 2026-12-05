@@ -1,0 +1,55 @@
+[package]
+name = "minecraft-mod-trigger"
+version = "1.0.1"
+description = "Minecraft Mod Trigger - Desktop application for monitoring mod loading"
+authors = ["FishBrain56"]
+edition = "2021"
+
+[lib]
+name = "minecraft_mod_trigger_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+tauri-plugin-store = "2"
+tauri-plugin-shell = "2"
+tauri-plugin-fs = "2"
+tauri-plugin-dialog = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-process = "2"
+tauri-plugin-clipboard-manager = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "native-tls"] }
+zip = "0.6"
+flate2 = "1.0"
+anyhow = "1.0"
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+directories = "5.0"
+toml = "0.8"
+url = "2.5"
+dirs = "5.0"
+
+# Viewer: Screen capture and streaming
+windows-capture = "2.0"
+webrtc = "0.10"
+bytes = "1.5"
+image = "0.25"
+bytemuck = "1.15"
+
+# WebSocket for signaling (viewer)
+tokio-tungstenite = { version = "0.21", features = ["native-tls"] }
+futures-util = "0.3"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true
